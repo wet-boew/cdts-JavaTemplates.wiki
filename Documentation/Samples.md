@@ -1,6 +1,6 @@
 # Sample Pages
 
-Sample Code for all features of the Web Template are available as part of the Zip file downloadable from the [Installation](Documentation/Installation) page.
+Sample Code for all features of the Web Template are available as part of the Zip file downloadable from the [Installation](Installation) page.
 
 ## Spring
 

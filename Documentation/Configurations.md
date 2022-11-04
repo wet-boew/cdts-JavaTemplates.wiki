@@ -1,7 +1,7 @@
 # Template Configurations
 The Web Template offers multiple ways to configure your site and its behavior to meet your needs. Below are the items that may be configured either statically via the configuration entries (file **goc.webtemplate.global.config.cdn.properties**) or programmatically. The code samples for each of these can be found in the Zip files of the web templates.
 
-See [Web Template Environments](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/DotNetTemplates/-/wikis/Enviornments)
+See [Web Template Environments](https://github.com/wet-boew/cdts-DotNetTemplates/wiki/Enviornments)
 and also [CDTS Web Template Configurations](http://www.gcpedia.gc.ca/wiki/CDTS_Web_Template_Configurations)
 
 # Adding your own StyleSheets CSS

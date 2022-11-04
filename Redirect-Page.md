@@ -1,6 +1,6 @@
 # GoC Web Template Samples - Redirect
     
-[Web Template Documentation (GCPedia)](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/JavaTemplates/wikis/home)
+[Web Template Documentation](https://github.com/wet-boew/cdts-JavaTemplates/wiki)
 
 You have been redirected to this page from a sample page.  
 This feature is executed after a user clicks a link exiting the current secured site/session and has selected to continue with the redirect.  
