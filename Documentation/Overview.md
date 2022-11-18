@@ -1,6 +1,6 @@
-The GC .Net Web Templates presented below are the results of our department having to integrate the [Centrally Deployed Templates Solution CDTS](http://www.gcpedia.gc.ca/wiki/Content_Delivery_Network) into our applications. The code provided here can be used by your team to reduce cost, time and energy in integrating the CDTS into your applications.
+The GC .Net Web Templates presented below are the results of our department having to integrate the [Centrally Deployed Templates Solution CDTS](https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html) into our applications. The code provided here can be used by your team to reduce cost, time and energy in integrating the CDTS into your applications.
 
-After reading the document [ESDC CDTS framework implementation](http://www.gcpedia.gc.ca/wiki/Content_Delivery_Network#CDN_framework_implementation_document) and seeing the impacts and changes required to our applications and the duplication of efforts to be done by each development team in doing this work, it was decided to create **Web Templates in both .Net and Java to assist developers in integrating the CDTS** and meet the Web Renewal projects requirements.
+After reading the document [ESDC CDTS framework implementation](https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html) and seeing the impacts and changes required to our applications and the duplication of efforts to be done by each development team in doing this work, it was decided to create **Web Templates in both .Net and Java to assist developers in integrating the CDTS** and meet the Web Renewal projects requirements.
 
 These Web Templates will:
 - reduce the duplication of effort in understanding the CDTS;
@@ -11,9 +11,10 @@ These Web Templates will:
 - reduces the complexity of the technologies used by the CDTS like Google Closure Templates, JSon;
 - provide the features in the language of the application (.Net or Java);
 
-# Change Logs
+# Change Logs/Releases
 
-For the up to date release/change log, please refer to: [Releases Tags](https://gccode.ssc-spc.gc.ca/iitb-dgiit/sds/GOCWebTemplates/JavaTemplates/releases)
+For up to date release tags, please refer to: [Releases Tags](https://github.com/wet-boew/cdts-JavaTemplates/releases)
+For up to date change log, please refer to: [Change Log](https://github.com/wet-boew/cdts-JavaTemplates/blob/master/CHANGELOG.md)
 
 
 # About this Guide
