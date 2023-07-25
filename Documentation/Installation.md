@@ -2,7 +2,7 @@
 
 Both Spring (using Thyemleaf) and JSP (using Apache Struts) versions are available as Maven projects.
 
-The GoC Web Templates implement version **4.0.47** of the CDTS templates and WET v4.0.55.   
+The GoC Web Templates implement version **4.1.0** of the CDTS templates and WET v4.0.63.   
 For more information: https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html#Current_CDTS_supported_versions
 
 ## ESDC Environment/Network
@@ -28,11 +28,11 @@ Within the ESDC network, all versions of the template are available as Maven arc
     * For Spring:
     >Archetype groupId=**ca.gc.gocwebtemplate**  
     >Archetype artifactId=**gocwebtemplate-sample-spring-archetype**  
-    >Archetype version=**2.6.0**  
+    >Archetype version=**3.0.0**  
     * For JSP:
     >Archetype groupId=**ca.gc.gocwebtemplate**  
     >Archetype artifactId=**gocwebtemplate-sample-jsp-archetype**  
-    >Archetype version=**2.6.0**  
+    >Archetype version=**3.0.0**  
 * Ensure the newly added artifact is selected in the list and click ```Next```
 * Enter the Maven groupId/artifactId/version for your new project and click ```Finish```
 * A new project should be created in your Eclipse workspace, containing all sample pages. Depending on your version of Eclipse, web validation may have to be turned down (in particular Web Resources validation) if errors are showing up in provided HTML.   
@@ -43,13 +43,13 @@ Within the ESDC network, all versions of the template are available as Maven arc
 
 For example:
 ```
-mvn archetype:generate -DarchetypeGroupId=ca.gc.gocwebtemplate -DarchetypeArtifactId=gocwebtemplate-sample-spring-archetype -DarchetypeVersion=2.6.0
+mvn archetype:generate -DarchetypeGroupId=ca.gc.gocwebtemplate -DarchetypeArtifactId=gocwebtemplate-sample-spring-archetype -DarchetypeVersion=3.0.0
 ```
 
 #### To update an existing project:
 * To simply point your existing project to the new version of the WebTemplate library, update the corresponding property in your pom.xml to:
     ``` xml
-    <webtemplate.version>2.6.0</webtemplate.version>
+    <webtemplate.version>3.0.0</webtemplate.version>
     ```
     **NOTE** that the web template version in the **cdn.properties** file should also be changed. Also, for the JSP project, the template/layout files and the static fallback HTML pages will need to be updated to the new version. For the Spring project, this only needs to be done if the layout and/or static fallback files were customized or the project is configured to point to an cutsom version of the CDTS.
 
@@ -74,8 +74,9 @@ Departments external to ESDC do not have access to ESDC's Maven repository. The 
 
 * Download and extract any of the following packages:  
 
-> **Spring** [gocwebtemplate-sample-spring-2.6.0.zip](https://github.com/wet-boew/cdts-JavaTemplates/files/10746451/gocwebtemplate-sample-spring-2.6.0.zip)  
-> **JSP** [gocwebtemplate-sample-jsp-2.6.0.zip](https://github.com/wet-boew/cdts-JavaTemplates/files/10746449/gocwebtemplate-sample-jsp-2.6.0.zip)
+> **Spring** [gocwebtemplate-sample-spring-3.0.0.zip](https://github.com/wet-boew/cdts-JavaTemplates/files/12164235/gocwebtemplate-sample-spring-3.0.0.zip)  
+> **JSP** [gocwebtemplate-sample-jsp-3.0.0.zip](https://github.com/wet-boew/cdts-JavaTemplates/files/12164237/gocwebtemplate-sample-jsp-3.0.0.zip)
+
 
 
 
@@ -94,7 +95,7 @@ Departments external to ESDC do not have access to ESDC's Maven repository. The 
 * To update an existing project to a newer version:
     * To point your existing project to the new version of the WebTemplate library, update the corresponding property in your pom.xml to:
     ``` xml
-    <webtemplate.version>2.6.0</webtemplate.version>
+    <webtemplate.version>3.0.0</webtemplate.version>
     ```
     * For the new version to be visible to the project, the **local-maven-repo** directory, which contains the internal dependencies will also have to be merged or replaced with the newer one from the downloaded archive.
     * **NOTE** that the web template version in the **cdn.properties** file should also be changed. Also, for the JSP project, the template/layout files and the static fallback HTML pages will need to be updated to the new version. For the Spring project, this only needs to be done if the layout and/or static fallback files were customized or the project is configured to point to an cutsom version of the CDTS.
