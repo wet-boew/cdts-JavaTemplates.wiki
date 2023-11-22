@@ -2,7 +2,7 @@
 
 Both Spring (using Thyemleaf) and JSP (using Apache Struts) versions are available as Maven projects.
 
-The GoC Web Templates implement version **5.0.0/2.7.0** of the CDTS templates and WET v4.0.70.1.   
+The GoC Web Templates implement version **5.0.0** of the CDTS templates and WET v4.0.70.1.   
 For more information: https://cenw-wscoe.github.io/sgdc-cdts/docs/index-en.html#Current_CDTS_supported_versions
 
 ## ESDC Environment/Network
