@@ -1,6 +1,6 @@
 # Documentation
 
-See [Installation](Documentation/Installation) for current web template version.
+See [Installation](Installation) for current web template version.
 
 - [Overview](Overview)
 - [CDTS](Cdts)
