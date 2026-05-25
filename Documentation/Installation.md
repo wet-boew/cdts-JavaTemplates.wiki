@@ -74,8 +74,9 @@ Departments external to ESDC do not have access to ESDC's Maven repository. The 
 
 * Download and extract any of the following packages:  
 
-> **Spring** [gocwebtemplate-sample-spring-4.0.5.zip](https://github.com/user-attachments/files/22234594/gocwebtemplate-sample-spring-4.0.5.zip)     
-> **JSP** [gocwebtemplate-sample-jsp-4.0.5.zip](https://github.com/user-attachments/files/22234602/gocwebtemplate-sample-jsp-4.0.5.zip)
+> **Spring** [gocwebtemplate-sample-spring-4.1.0.zip](https://github.com/user-attachments/files/28219919/gocwebtemplate-sample-spring-4.1.0.zip)      
+> **JSP** [gocwebtemplate-sample-jsp-4.1.0.zip](https://github.com/user-attachments/files/28219939/gocwebtemplate-sample-jsp-4.1.0.zip)
+
 
 #### To create a new project in Eclipse:
 * Launch the Eclipse IDE
